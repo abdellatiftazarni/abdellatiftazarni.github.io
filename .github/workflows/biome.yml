@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
       - name: Setup Biome
         uses: biomejs/setup-biome@f382a98e582959e6aaac8e5f8b17b31749018780 # v2.5.0
-        with:
-          version: latest
+        # No version pinned here: setup-biome reads the version from package.json (2.2.5),
+        # so CI matches the local toolchain instead of tracking `latest`.
       - name: Run Biome
         run: biome ci ./src --reporter=github
