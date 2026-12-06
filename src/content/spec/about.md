@@ -4,8 +4,6 @@ I'm **Abdellatif Tazarni** — a 21-year-old cybersecurity engineering student f
 
 I specialize in **Active Directory exploitation** and **web application pentesting**. Holder of **eCPPT** and **CRTA** certifications, currently preparing **eWPTX**. Consistent top finisher in Moroccan CTF competitions.
 
-Member of [**APT212**](https://bio.site/apt212) — a Moroccan cybersecurity team.
-
 **Pro Hacker** on [HackTheBox](https://app.hackthebox.com/users/2244256), ranked **Top 23 in Morocco** on the HTB leaderboard.
 
 ---
@@ -43,6 +41,18 @@ National machine-style CTF competition covering offensive security and web explo
 ### 🥉 3rd Place — CyberDune CTF 2025
 
 National machine-style CTF competition.
+
+---
+
+### 🏅 Winner — CSAW Quantum Computing Security Challenge (MENA)
+
+Winner of the **CSAW Quantum Computing Security Challenge** in the MENA region, held in **Abu Dhabi**.
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-1.jpeg)
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-2.jpeg)
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-3.jpeg)
 
 ---
 

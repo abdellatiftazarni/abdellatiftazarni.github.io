@@ -76,11 +76,6 @@ export const profileConfig: ProfileConfig = {
 			url: "https://app.hackthebox.com/users/2244256",
 		},
 		{
-			name: "APT212",
-			icon: "fa6-solid:users",
-			url: "https://bio.site/apt212",
-		},
-		{
 			name: "Email",
 			icon: "fa6-solid:envelope",
 			url: "mailto:abdellatiftazarni@gmail.com",
