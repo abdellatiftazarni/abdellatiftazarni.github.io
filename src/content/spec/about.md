@@ -24,7 +24,7 @@ Organized by **DGSSI** in partnership with **SecDojo** · **1st out of 1,100+ te
 
 ---
 
-### 🏅 Winner — CSAW Quantum Computing Security Challenge (MENA)
+### 🏅 Winner — CSAW Quantum Computing Security Challenge (MENA) 🇦🇪
 
 Winner of the **CSAW Quantum Computing Security Challenge** in the MENA region, held in **Abu Dhabi**.
 
