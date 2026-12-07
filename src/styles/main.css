@@ -158,4 +158,7 @@
 	#swup-container:has([data-home-feed]) {
 		grid-row-start: 3;
 	}
+	#main-grid:has([data-home-feed]) > .footer {
+		grid-row-start: 4;
+	}
 }

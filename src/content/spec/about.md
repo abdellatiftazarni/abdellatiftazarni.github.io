@@ -18,7 +18,7 @@ Organized by **DGSSI** in partnership with **SecDojo** · **1st out of 1,100+ te
 
 ![MACC CTF](/assets/images/ctf/macc/macc-2.png)
 
-![MACC CTF](/assets/images/ctf/macc/macc-3.jpeg)
+![MACC CTF](/assets/images/ctf/macc/macc-3.png)
 
 ![MACC CTF](/assets/images/ctf/macc/macc-4.jpeg)
 
