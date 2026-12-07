@@ -4,7 +4,7 @@ I'm **Abdellatif Tazarni** — a 21-year-old cybersecurity engineering student f
 
 I specialize in **Active Directory exploitation** and **web application pentesting**. Holder of **eCPPT** and **CRTA** certifications, currently preparing **eWPTX**. Consistent top finisher in Moroccan CTF competitions.
 
-**Pro Hacker** on [HackTheBox](https://app.hackthebox.com/users/2244256), ranked **Top 23 in Morocco** on the HTB leaderboard.
+**Pro Hacker** on [HackTheBox](https://app.hackthebox.com/users/2244256), ranked **Top 13 in Morocco** on the HTB leaderboard. Finished **1st place in Season 12 (AERO)** and **21st worldwide** that season.
 
 ---
 
