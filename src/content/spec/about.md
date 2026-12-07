@@ -2,7 +2,7 @@
 
 I'm **Abdellatif Tazarni** — a 21-year-old cybersecurity engineering student from Morocco, passionate about offensive security and penetration testing. I go by **0xninho** on HackTheBox and CTF platforms.
 
-I specialize in **Active Directory exploitation** and **web application pentesting**. Holder of **eCPPT** and **CRTA** certifications, currently preparing **eWPTX**. Consistent top finisher in Moroccan CTF competitions.
+I specialize in **Active Directory exploitation** and **web application pentesting**. Holder of **eCPPT**, **eWPTX** and **CRTA** certifications. Consistent top finisher in Moroccan CTF competitions.
 
 **Pro Hacker** on [HackTheBox](https://app.hackthebox.com/users/2244256), ranked **Top 13 in Morocco** on the HTB leaderboard. Finished **1st place in Season 12 (AERO)** and **21st worldwide** that season.
 
@@ -16,7 +16,7 @@ Organized by **DGSSI** in partnership with **SecDojo** · **1st out of 1,100+ te
 
 ![MACC CTF](/assets/images/ctf/macc/macc-1.jpeg)
 
-![MACC CTF](/assets/images/ctf/macc/macc-2.png)
+<img src="/assets/images/ctf/macc/macc-2.png" alt="MACC CTF" style="display:block;margin-left:auto;margin-right:auto;" />
 
 ![MACC CTF](/assets/images/ctf/macc/macc-3.png)
 
