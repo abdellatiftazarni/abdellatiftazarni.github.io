@@ -153,3 +153,9 @@
     }
   }
 }
+/* Home page on mobile: show the profile sidebar before the post list */
+@media (max-width: 1023px) {
+	#swup-container:has([data-home-feed]) {
+		grid-row-start: 3;
+	}
+}

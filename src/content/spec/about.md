@@ -16,11 +16,23 @@ Organized by **DGSSI** in partnership with **SecDojo** · **1st out of 1,100+ te
 
 ![MACC CTF](/assets/images/ctf/macc/macc-1.jpeg)
 
-![MACC CTF](/assets/images/ctf/macc/macc-2.jpeg)
+![MACC CTF](/assets/images/ctf/macc/macc-2.png)
 
 ![MACC CTF](/assets/images/ctf/macc/macc-3.jpeg)
 
 ![MACC CTF](/assets/images/ctf/macc/macc-4.jpeg)
+
+---
+
+### 🏅 Winner — CSAW Quantum Computing Security Challenge (MENA)
+
+Winner of the **CSAW Quantum Computing Security Challenge** in the MENA region, held in **Abu Dhabi**.
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-1.jpeg)
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-2.jpeg)
+
+![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-3.jpeg)
 
 ---
 
@@ -44,17 +56,6 @@ National machine-style CTF competition.
 
 ---
 
-### 🏅 Winner — CSAW Quantum Computing Security Challenge (MENA)
-
-Winner of the **CSAW Quantum Computing Security Challenge** in the MENA region, held in **Abu Dhabi**.
-
-![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-1.jpeg)
-
-![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-2.jpeg)
-
-![CSAW Quantum Computing Security Challenge](/assets/images/ctf/csaw/csaw-3.jpeg)
-
----
 
 ## Curriculum Vitae
 
